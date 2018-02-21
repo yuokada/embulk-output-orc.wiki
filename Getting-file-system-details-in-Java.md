@@ -1,3 +1,4 @@
+あとでこのコードを試す。  
 https://stackoverflow.com/questions/15656139/get-partition-and-volume-information
 ```java
 import javax.swing.*;
