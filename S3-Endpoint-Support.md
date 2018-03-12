@@ -14,6 +14,17 @@ https://github.com/prestodb/presto/blob/5e2e9c45aae7e5bb6bb507b4121c5b0fc51f52ca
 https://github.com/prestodb/presto/blob/eb176875ac5da1f1d57de54042be345105ac5d40/presto-hive/src/main/java/com/facebook/presto/hive/s3/PrestoS3FileSystem.java#L659-L672
 
 ```
+        boolean regionOrEndpointSet = false;
+
+        // use local region when running inside of EC2
+        if (pinS3ClientToCurrentRegion) {
+            Region region = Regions.getCurrentRegion();
+            if (region != null) {
+                clientBuilder = clientBuilder.withRegion(region.getName());
+                regionOrEndpointSet = true;
+            }
+        }
+
         String endpoint = hadoopConfig.get(S3_ENDPOINT);
         if (endpoint != null) {
             clientBuilder = clientBuilder.withEndpointConfiguration(new EndpointConfiguration(endpoint, null));
@@ -28,4 +39,7 @@ https://github.com/prestodb/presto/blob/eb176875ac5da1f1d57de54042be345105ac5d40
             clientBuilder = clientBuilder.withRegion(US_EAST_1);
             clientBuilder.setForceGlobalBucketAccessEnabled(true);
         }
+
+        return clientBuilder.build();
+
 ```
