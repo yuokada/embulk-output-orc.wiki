@@ -43,3 +43,6 @@ https://github.com/prestodb/presto/blob/eb176875ac5da1f1d57de54042be345105ac5d40
         return clientBuilder.build();
 
 ```
+
+----
+https://play.minio.io:9000/minio/orc-demo/
