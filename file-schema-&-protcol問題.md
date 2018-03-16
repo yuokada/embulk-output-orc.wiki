@@ -2,3 +2,8 @@
 
 - [Paths (Java Platform SE 7 )](https://docs.oracle.com/javase/jp/7/api/java/nio/file/Paths.html "Paths (Java Platform SE 7 )")
 - [FileSystemProvider (Java Platform SE 7 )](https://docs.oracle.com/javase/jp/7/api/java/nio/file/spi/FileSystemProvider.html "FileSystemProvider (Java Platform SE 7 )")
+
+  ```
+  abstract String	getScheme()
+  このプロバイダを識別する URI スキームを返します。
+  ```
