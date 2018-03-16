@@ -9,4 +9,4 @@
   このプロバイダを識別する URI スキームを返します。
   ```
 
-**Paths -> FileSystem -> FileSystemProvider** この流れで取れるのでは？
+**Path -> FileSystem -> FileSystemProvider** この流れで取れるのでは？
