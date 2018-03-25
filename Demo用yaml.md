@@ -42,3 +42,10 @@ out:
   compression_kind: ZLIB
 
 ```
+
+``` ~/.aws/config
+[default]
+aws_access_key_id =AKIAIEXEOBCVVKZSNLRQ
+aws_secret_access_key = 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
+
+```
