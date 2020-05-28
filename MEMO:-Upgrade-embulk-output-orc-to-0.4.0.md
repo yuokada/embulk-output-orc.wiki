@@ -1,0 +1,10 @@
+[Upgrade embulk\-output\-orc to 0\.4\.0 by yuokada · Pull Request \#22 · yuokada/embulk\-output\-orc](https://github.com/yuokada/embulk-output-orc/pull/22)
+
+依存性解決するまでのメモ書き。
+
+- [org\.apache\.hadoop : hadoop\-hdfs : 3\.2\.1 \- The Central Repository Search Engine](https://search.maven.org/artifact/org.apache.hadoop/hadoop-hdfs/3.2.1/jar)
+- [Maven Repository: org\.apache\.hadoop » hadoop\-aws » 3\.2\.1](https://mvnrepository.com/artifact/org.apache.hadoop/hadoop-aws/3.2.1)
+
+依存関係を眺めながら解決をしていくしかない。
+
+- emembulk-output-orcのコードの方も改修が必要かな。
