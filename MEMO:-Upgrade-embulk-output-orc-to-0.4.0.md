@@ -28,3 +28,27 @@ one error found
 
 FAILURE: Build failed with an exception.
 ```
+
+`hive-storage-api` がエラーの原因らしいのでこれに依存しているものを調べる。
+```
+~/w/I/embulk-output-orc ❯❯❯ ./gradlew dependencyInsight --configuration compile --dependency hive-storage-api 
+Starting a Gradle Daemon, 1 busy and 1 incompatible Daemons could not be reused, use --status for details
+
+> Task :dependencyInsight
+org.apache.hive:hive-storage-api:2.7.1
+   variant "runtime" [
+      org.gradle.status          = release (not requested)
+      org.gradle.usage           = java-runtime (not requested)
+      org.gradle.libraryelements = jar (not requested)
+      org.gradle.category        = library (not requested)
+   ]
+
+org.apache.hive:hive-storage-api:2.7.1
+\--- org.apache.orc:orc-core:1.5.10
+     \--- compile
+
+A web-based, searchable dependency report is available by adding the --scan option.
+
+BUILD SUCCESSFUL in 38s
+1 actionable task: 1 executed
+```
