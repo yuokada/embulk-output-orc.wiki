@@ -8,3 +8,23 @@
 依存関係を眺めながら解決をしていくしかない。
 
 - emembulk-output-orcのコードの方も改修が必要かな。
+
+
+### 2020/05/30
+
+Hmm...
+
+```
+~/w/I/embulk-output-orc ❯❯❯ ./gradlew test
+
+> Task :compileScala
+Pruning sources from previous analysis, due to incompatible CompileSetup.
+/Users/yuokada/works/IdeaProjects/embulk-output-orc/src/main/scala/org/embulk/output/orc/OrcColumnVisitor.scala:8: Class org.apache.hadoop.io.Writable not found - continuing with a stub.
+class OrcColumnVisitor(val reader: PageReader, val batch: VectorizedRowBatch, val i: Integer) extends ColumnVisitor {
+                                                          ^
+one error found
+
+> Task :compileScala FAILED
+
+FAILURE: Build failed with an exception.
+```
