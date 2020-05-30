@@ -81,3 +81,8 @@ A web-based, searchable dependency report is available by adding the --scan opti
 BUILD SUCCESSFUL in 30s
 1 actionable task: 1 executed
 ```
+
+
+Hadoop ３系にアップグレードするのはORCがボトルネックとなって難しい感じだな。。。
+- [Maven Repository: org\.apache\.hadoop » hadoop\-aws » 3\.2\.1](https://mvnrepository.com/artifact/org.apache.hadoop/hadoop-aws/3.2.1)
+- [Hadoop 3: Comparison with Hadoop 2 and Spark \| ActiveWizards: data science and engineering lab](https://activewizards.com/blog/hadoop-3-comparison-with-hadoop-2-and-spark/)
