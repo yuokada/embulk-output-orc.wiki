@@ -85,4 +85,9 @@ BUILD SUCCESSFUL in 30s
 
 Hadoop ３系にアップグレードするのはORCがボトルネックとなって難しい感じだな。。。
 - [Maven Repository: org\.apache\.hadoop » hadoop\-aws » 3\.2\.1](https://mvnrepository.com/artifact/org.apache.hadoop/hadoop-aws/3.2.1)
+- [Maven Repository: org\.apache\.hadoop » hadoop\-aws » 2\.10\.0](https://mvnrepository.com/artifact/org.apache.hadoop/hadoop-aws/2.10.0)
+- [Maven Repository: org\.apache\.hadoop » hadoop\-aws » 3\.1\.1](https://mvnrepository.com/artifact/org.apache.hadoop/hadoop-aws/3.1.1)
+
 - [Hadoop 3: Comparison with Hadoop 2 and Spark \| ActiveWizards: data science and engineering lab](https://activewizards.com/blog/hadoop-3-comparison-with-hadoop-2-and-spark/)
+- [Comparison Between Hadoop 2\.x vs Hadoop 3\.x \- DataFlair](https://data-flair.training/blogs/hadoop-2-x-vs-hadoop-3-x-comparison/)
+- [Hadoop 2 vs Hadoop 3 \- Why You Should Work on Hadoop Latest Version \- DataFlair](https://data-flair.training/blogs/hadoop-2-vs-hadoop-3/)
