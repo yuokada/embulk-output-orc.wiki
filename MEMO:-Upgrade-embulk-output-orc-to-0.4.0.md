@@ -52,3 +52,32 @@ A web-based, searchable dependency report is available by adding the --scan opti
 BUILD SUCCESSFUL in 38s
 1 actionable task: 1 executed
 ```
+
+`provided` なのか新しいバージョンが使えそうではある。
+
+```
+~/w/I/embulk-output-orc ❯❯❯ ./gradlew dependencyInsight --configuration compile --dependency hive-storage-api
+
+> Task :dependencyInsight
+org.apache.hive:hive-storage-api:2.7.2
+   variant "runtime" [
+      org.gradle.status          = release (not requested)
+      org.gradle.usage           = java-runtime (not requested)
+      org.gradle.libraryelements = jar (not requested)
+      org.gradle.category        = library (not requested)
+   ]
+   Selection reasons:
+      - By conflict resolution : between versions 2.7.2 and 2.7.1
+
+org.apache.hive:hive-storage-api:2.7.2
+\--- compile
+
+org.apache.hive:hive-storage-api:2.7.1 -> 2.7.2
+\--- org.apache.orc:orc-core:1.6.3
+     \--- compile
+
+A web-based, searchable dependency report is available by adding the --scan option.
+
+BUILD SUCCESSFUL in 30s
+1 actionable task: 1 executed
+```
