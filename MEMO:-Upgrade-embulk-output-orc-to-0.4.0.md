@@ -95,3 +95,8 @@ Hadoop awsだけアップグレードするって選択肢はあるんだろう�
 - [Hadoop 3: Comparison with Hadoop 2 and Spark \| ActiveWizards: data science and engineering lab](https://activewizards.com/blog/hadoop-3-comparison-with-hadoop-2-and-spark/)
 - [Comparison Between Hadoop 2\.x vs Hadoop 3\.x \- DataFlair](https://data-flair.training/blogs/hadoop-2-x-vs-hadoop-3-x-comparison/)
 - [Hadoop 2 vs Hadoop 3 \- Why You Should Work on Hadoop Latest Version \- DataFlair](https://data-flair.training/blogs/hadoop-2-vs-hadoop-3/)
+
+- [S3の署名バージョン2 廃止に対応する方法を調べてみた（Embulk S3プラグイン編） – サーバーワークスエンジニアブログ](http://blog.serverworks.co.jp/tech/2019/04/17/s3-sigv2-to-sigv4-embulk-input-s3/)
+
+    - [mapreduce \- Fixing java\.lang\.NoSuchMethodError: com\.amazonaws\.util\.StringUtils\.trim \- Stack Overflow](https://stackoverflow.com/questions/51315605/fixing-java-lang-nosuchmethoderror-com-amazonaws-util-stringutils-trim)
+    - [java\.lang\.NoSuchMethodError: com\.amazonaws\.util\.StringUtils\.lowerCase · Issue \#654 · aws/aws\-sdk\-java](https://github.com/aws/aws-sdk-java/issues/654)
